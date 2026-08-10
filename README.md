@@ -1,4 +1,4 @@
-# ScientificBenchmarks
+# Scientific Benchmarks
 
 A public, self-contained set of deterministic computational-physics evaluation tasks.
 The repository demonstrates benchmark design principles without reproducing proprietary
